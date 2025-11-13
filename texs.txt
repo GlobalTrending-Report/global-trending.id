@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global Trending — Berita Singkat & Video Pendek</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:50px;">
+  <h1>Selamat datang di Global Trending</h1>
+  <p>Website berita singkat & video pendek.</p>
+  <a href="https://www.youtube.com/@GlobalTrending-Report" target="_blank">Kunjungi Channel YouTube Kami</a>
+</body>
+</html>
